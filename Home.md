@@ -1,2 +1,2 @@
 Welcome to the Quick-scanneR wiki!
-![](/doc/UI.png)
+![](https://github.com/CMPUT301W24T07/Quick-scanneR/blob/main/doc/UI.png)
