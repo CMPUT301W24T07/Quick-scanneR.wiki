@@ -41,7 +41,7 @@
 
 ***
 
-<h3> \<<Abstract>\> User<h3>
+<h3> << Abstract >> User<h3>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
