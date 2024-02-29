@@ -1,8 +1,6 @@
 
 <h1>Administrator<h1>
 
-***
-
 | Responsibilities | Collaborators |
 | ----- | ---- |
 | Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | 
