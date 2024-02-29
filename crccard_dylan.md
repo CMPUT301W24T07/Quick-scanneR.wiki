@@ -4,4 +4,4 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | Description
+| Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | Descriptionasdfasdfasdfasdfafdsfadfdsadsaf
