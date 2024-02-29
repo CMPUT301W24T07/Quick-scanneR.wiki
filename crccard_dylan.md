@@ -37,8 +37,7 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| 
-The List of Attendees must also include information about how many times an attendee has checked into an event. 	|
+| The List of Attendees must also include information about how many times an attendee has checked into an event. 	|
 
 ***
 
