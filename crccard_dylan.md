@@ -24,7 +24,7 @@
 
 
 ***
-<h3>Organiser<h3>
+<h1>Organiser<h1>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
