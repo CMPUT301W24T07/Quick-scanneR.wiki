@@ -14,8 +14,9 @@
 | Administrator calls on the App Class to handle the logic needed to remove items. 	|
 
 
+***
 
-<h1>Attendee<h1>
+<h3>Attendee<h3>
 
 
 | Responsibilities | Collaborators |
@@ -28,7 +29,7 @@
 
 
 ***
-<h1>Organiser<h1>
+<h3>Organiser<h3>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
