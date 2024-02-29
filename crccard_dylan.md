@@ -1,5 +1,5 @@
 ***
-<h3>Administrator<h3>
+<h1>Administrator<h1>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
