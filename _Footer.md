@@ -12,4 +12,4 @@
 
 | **Responsibilities**<br><br>Can Browse/Remove images<br>Can Browse/Remove events<br>Can Browse/Remove profiles   	| **Collaborators**<br><br>App 	|
 |------------------------------------------------------------------------------------------------------------------	|------------------------------	|
-| **Notes (Back of Card)**<br><br>Administrator calls on the App Class to handle the logic needed to remove items. 	                              	
+| <h3>Notes (Back of Card)<h3><br><br>Administrator calls on the App Class to handle the logic needed to remove items. 	                              	
