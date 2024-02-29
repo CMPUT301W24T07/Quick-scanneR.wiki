@@ -85,7 +85,7 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Administrator calls on the App Class to handle the logic needed to remove items. 	|
+|  	|
 
 
 ***
