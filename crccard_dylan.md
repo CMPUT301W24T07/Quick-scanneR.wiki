@@ -33,12 +33,11 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Can create a new event. <br> Generate/reuse a unique QR code. <br> Generate a unique promotion QR code. <br> View the list of checked-in attendees.  <br> Track real-time attendance. <br> Send notifications to all attendees through the app. <br> Upload an event poster. <br> Receive alerts for important milestones. <br> Share QR code image to other apps. <br> See on a map where users are <br> checking in from. 
-   | App | 
+| Can create a new event. <br> Generate/reuse a unique QR code. <br> Generate a unique promotion QR code. <br> View the list of checked-in attendees.  <br> Track real-time attendance. <br> Send notifications to all attendees through the app. <br> Upload an event poster. <br> Receive alerts for important milestones. <br> Share QR code image to other apps. <br> See on a map where users are <br> checking in from.   | App | 
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| The List of Attendees must also include information about how many times an attendee has checked into an event 	|
+| Imported Class, or we extend an imported class for specialization. 	|
 
 ***
 
