@@ -1,11 +1,16 @@
-* test
-* test
+***
+Administrator
+* Responsibilities
+** Can Browse/Remove images
 
-* * * test
-1. test numbering
-> test right arrow
-test
 
 ***
-test 3 dots
-`test <> `
+Attendee
+* Responsibilities
+** Can check into events
+
+
+***
+Organiser
+* Responsibilities
+** Can create a new event
