@@ -9,12 +9,10 @@
 |----------------------------------------------------------------------------------	|
 | Administrator calls on the App Class to handle the logic needed to remove items. 	|
 
-***
 
 
 <h3>Attendee<h3>
 
-***
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
