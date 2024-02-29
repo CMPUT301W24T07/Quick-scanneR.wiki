@@ -1,16 +1,3 @@
-***
-### Administrator
-1.  Responsibilities
-> ** Can Browse/Remove images
-
-
-***
-### Attendee
-* Responsibilities
-** Can check into events
-
-
-***
-### Organiser
-* Responsibilities
-** Can create a new event
+| **Responsibilities**  Can Browse/Remove images Can Browse/Remove events Can Browse/Remove profiles 	| **Collaborators**  App                                                           	|
+|----------------------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------	|
+| **Notes (Back of Card)**                                                                           	| Administrator calls on the App Class to handle the logic needed to remove items. 	|
