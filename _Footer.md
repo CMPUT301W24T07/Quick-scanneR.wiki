@@ -1,4 +1,4 @@
-### Administrator
+<h2>Administrator</h2>
 
 |**Responsibilities** <br><br>Can Browse/Remove images<br>Can Browse/Remove events<br>Can Browse/Remove profiles 	|**Collaborators**<br><br>App                                                     	|
 |----------------------------------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------	|
