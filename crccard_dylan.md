@@ -37,7 +37,8 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Imported Class, or we extend an imported class for specialization. 	|
+| 
+The List of Attendees must also include information about how many times an attendee has checked into an event. 	|
 
 ***
 
