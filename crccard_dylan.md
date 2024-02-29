@@ -64,7 +64,6 @@
 |----------------------------------------------------------------------------------	|
 | Handles the logic  for Administrator's deletion events. Interacts with the firebase backend to delete items. 	|
 
-***
 
 ***
 <h3>Events<h3>
@@ -77,7 +76,6 @@
 |----------------------------------------------------------------------------------	|
 | Each Event shares similar attributes, as each Event has a QR-Code, Organiser, Location, etc. Therefore we make it a class.. 	|
 
-***
 
 ***
 <h3>FireBase<h3>
@@ -90,7 +88,6 @@
 |----------------------------------------------------------------------------------	|
 | Administrator calls on the App Class to handle the logic needed to remove items. 	|
 
-***
 
 ***
 <h3>QR-Scanner<h3>
