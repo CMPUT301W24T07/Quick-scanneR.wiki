@@ -1,7 +1,7 @@
 ***
 Administrator
-* Responsibilities
-** Can Browse/Remove images
+1.  Responsibilities
+> ** Can Browse/Remove images
 
 
 ***
