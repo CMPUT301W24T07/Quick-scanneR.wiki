@@ -1,5 +1,5 @@
 
-<h1>Administrator<h1>
+<h2>Administrator<h2>
 | Responsibilities | Collaborators |
 | ----- | ---- |
 | Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | 
