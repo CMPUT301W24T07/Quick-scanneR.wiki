@@ -4,6 +4,5 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Can browse/remove events
-Can browse/remove images
-Can browse/remove profiles   | List all new or modified files |
+| 
+Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | List all new or modified files |
