@@ -1,16 +1,16 @@
 ***
-Administrator
+### Administrator
 1.  Responsibilities
 > ** Can Browse/Remove images
 
 
 ***
-Attendee
+### Attendee
 * Responsibilities
 ** Can check into events
 
 
 ***
-Organiser
+### Organiser
 * Responsibilities
 ** Can create a new event
