@@ -52,7 +52,6 @@
 |----------------------------------------------------------------------------------	|
 | Organisers, Attendee, Administrator inherit from User 	|
 
-***
 
 ***
 <h3>App<h3>
