@@ -11,7 +11,7 @@
 
 
 
-<h3>Attendee<h3>
+<h1>Attendee<h1>
 
 
 | Responsibilities | Collaborators |
