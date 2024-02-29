@@ -25,7 +25,7 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| The List of Attendees must also include information about how many times an attendee has checked into an event.	
+| Profile Information Includes<br>- Profile picture<br>- Name<br>- Homepage<br>- Contact Information.<br>If empty, profile picture should be automatically generated based on name.	
 
 
 ***
