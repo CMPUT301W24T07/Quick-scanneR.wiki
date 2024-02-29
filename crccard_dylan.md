@@ -1,5 +1,9 @@
 
-<h1>Administrator<h1>
+
+
+***
+
+<h3>Administrator<h3>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
@@ -87,7 +91,6 @@
 | Administrator calls on the App Class to handle the logic needed to remove items. 	|
 
 ***
-
 
 ***
 <h3>QR-Scanner<h3>
