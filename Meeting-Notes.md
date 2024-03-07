@@ -19,6 +19,9 @@ Floating action button
 Another button in dropdown my event to direct to organized event.
 Nav bar tab
 
+
+***
+
 ## March 6, 2024
 ### Members present: 
 - [x] : Ayaan
@@ -38,3 +41,6 @@ Nav bar tab
 ### Need to/ ideas:
 * Rearrange user story priorities. See which ones can be done by Friday.
 * Another button in dropdown my event to direct to organized event.
+
+
+***
