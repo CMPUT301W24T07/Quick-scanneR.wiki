@@ -2,7 +2,7 @@
 ### Members present: 
 - [x] : Ayaan
 - [x] : Aryan
-- [x] : Crystal
+- [x] : Crystal ✏️ 
 - [x] : Dylan
 - [x] : Joey
 - [x] : Sid
@@ -27,7 +27,7 @@
 - [x] : Ayaan
 - [x] : Aryan
 - [x] : Crystal
-- [x] : Dylan
+- [x] : Dylan ✏️ 
 - [x] : Joey
 - [x] : Sid
 
