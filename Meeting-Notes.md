@@ -29,10 +29,10 @@ Nav bar tab
 - [x] : Sid
 
 ### What we did:
-> Gave each Event and each User a unique identifier
-> Discussed/Added the Controller Model
-> Reviewed User Stories and talked through everyone's work progress.
-> Removed notification bell
+* Gave each Event and each User a unique identifier
+* Discussed/Added the Controller Model
+* Reviewed User Stories and talked through everyone's work progress.
+* Removed notification bell
 
 
 ### Need to/ ideas:
