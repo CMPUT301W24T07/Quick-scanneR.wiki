@@ -27,3 +27,14 @@ Nav bar tab
 - [x] : Dylan
 - [x] : Joey
 - [x] : Sid
+
+### What we did:
+Gave each Event and each User a unique identifier
+Discussed/Added the Controller Model
+Reviewed User Stories and talked through everyone's work progress.
+Removed notification bell
+
+
+### Need to/ ideas:
+Rearrange user story priorities. See which ones can be done by Friday.
+Another button in dropdown my event to direct to organized event.
