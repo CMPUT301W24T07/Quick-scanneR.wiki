@@ -5,8 +5,7 @@
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
-- [] : Sid
-
+- : Sid
 ### What we did:
 * Made a mockup UML 
 * Created a basic layout for CRC-cards
