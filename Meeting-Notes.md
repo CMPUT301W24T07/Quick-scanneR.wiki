@@ -1,3 +1,26 @@
+## Feb 12, 2024 Meeting
+### Members present: 
+- [x] : Ayaan
+- [x] : Aryan
+- [x] : Crystal
+- [x] : Dylan  ✍️  
+- [x] : Joey
+- [] : Sid
+
+### What we did:
+* Made a mockup UML 
+* Created a basic layout for CRC-cards
+* Created a list of questions to understand requirements
+
+
+### Need to/ ideas:
+* Assign User Stories
+* Start Product Backlog 
+
+
+
+***
+
 ## Feb.28th meeting:
 ### Members present: 
 - [x] : Ayaan
