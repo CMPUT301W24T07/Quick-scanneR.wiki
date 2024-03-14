@@ -3,7 +3,9 @@
 ***
 
 ## UI Mock-ups
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/98c51c5b-15a3-47e8-8eb2-37b6d28d3de8)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/3839f064-abde-430e-8082-998a69d2b84f)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/8b6b3964-bffe-4796-adc1-d5be3d2a8e6d)
+
 
 ***
 
@@ -15,32 +17,31 @@ How our stories are connected.
 
 ## Storyboards (Part 2 of 6)
 ### Announcements
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/82de4b2f-3a2d-463f-b625-15ca00288265)
- 
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/50e06152-6c73-48cb-84a6-4c458e277d70)
+
 ***
 
 ## Storyboards (Part 3 of 6)
 ### Admin
-
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/9764d7ec-672b-4a48-ab48-cade868b55b5)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/7b7454d6-c091-41b0-bd19-bd1229bd2cb8)
 
 ***
 
 ## Storyboards (Part 4 of 6)
 ### Profile 
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/5a54bda6-1874-4fd2-a7a2-6d8ab7b169b9)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/af1990ce-6c34-411d-aae1-aa8bbe478908)
 
 ***
 ## Storyboards (Part 5 of 6)
 ### Events details/sharing/notifications
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/6692469b-6d1e-4192-b1d9-91efa7d6268e)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/0ce2dc23-f605-44ce-b995-e14345605300)
 
 
 ***
 
 ## Storyboards (Part 6 of 6)
 ### QR-Scanner and Events Page
-![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/86c7f2b0-58e8-4a43-b3a4-db1b68cf2b4f)
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/371d1b2b-bbd0-4576-a048-f886cecb1921)
 
 
 ***
