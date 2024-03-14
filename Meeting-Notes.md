@@ -83,12 +83,12 @@
 * Explained and began using the "issues" functionality on Github
 
 
-### Need to/ ideas:
+### Discussed Implementation changes:
 * Remove Parcelable in the Event Model (Assigned in issues)
 * Delete unused constructors (Assigned in issues)
 * Change return type for Firebase Controllers 
 * Seperate Signed-in and Checked-in Events for Class User
-* For Events class, change attendeeslist to be a hashmap with <Key,Value> = <UserID, int> to count check-ins
+* For Events class, change attendeeslist to be a hashmap with <Key,Value> = <UserID, int> to count check-ins (Assigned in issues)
 
 
 
