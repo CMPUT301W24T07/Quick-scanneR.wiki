@@ -18,5 +18,7 @@
 ![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/9764d7ec-672b-4a48-ab48-cade868b55b5)
 
 
-Project Part 2:
+***
+
+### Project Part 2: Figma Upload
 ![](https://github.com/CMPUT301W24T07/Quick-scanneR/blob/main/doc/UI.png)
