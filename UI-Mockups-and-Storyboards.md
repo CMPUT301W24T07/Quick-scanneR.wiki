@@ -45,5 +45,5 @@ How our stories are connected.
 
 ***
 
-### Project Part 2: Figma UI Planning
+### Project Part 2: Figma UI Planning (Archived)
 ![](https://github.com/CMPUT301W24T07/Quick-scanneR/blob/main/doc/UI.png)
