@@ -20,5 +20,5 @@
 
 ***
 
-### Project Part 2: Figma Upload
+### Project Part 2: Figma UI Planning
 ![](https://github.com/CMPUT301W24T07/Quick-scanneR/blob/main/doc/UI.png)
