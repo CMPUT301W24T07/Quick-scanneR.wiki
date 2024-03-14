@@ -66,3 +66,30 @@
 
 
 ***
+
+
+## March 13, 2024 Meeting
+### Members present: 
+- [x] : Ayaan
+- [x] : Aryan
+- [x] : Crystal
+- [x] : Dylan  ✍️  
+- [x] : Joey
+- [x] : Sid
+
+### What we did:
+* Explained our code and ideas 
+* Assigned Stories in Github Backlog
+* Explained and began using the "issues" functionality on Github
+
+
+### Need to/ ideas:
+* Remove Parcelable in the Event Model (Assigned in issues)
+* Delete unused constructors (Assigned in issues)
+* Change return type for Firebase Controllers 
+* Seperate Signed-in and Checked-in Events for Class User
+* For Events class, change attendeeslist to be a hashmap with <Key,Value> = <UserID, int> to count check-ins
+
+
+
+***
