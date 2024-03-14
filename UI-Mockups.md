@@ -23,6 +23,11 @@
 
 ![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/9764d7ec-672b-4a48-ab48-cade868b55b5)
 
+***
+
+## Storyboards (Part 4 of 4)
+### Profile 
+![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/5a54bda6-1874-4fd2-a7a2-6d8ab7b169b9)
 
 ***
 
