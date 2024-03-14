@@ -1,4 +1,4 @@
-# For Halfway Checkpoint (Project Part 3)
+# Project Part 3: UI Mockups and Storyboards
 
 ***
 
