@@ -93,3 +93,23 @@
 
 
 ***
+
+
+
+## March 20, 2024 Meeting
+### Members present: 
+- [] : Ayaan
+- [x] : Aryan
+- [x] : Crystal
+- [x] : Dylan  ✍️  
+- [x] : Joey
+- [] : Sid
+
+### What we did:
+* Discussed the complicated parts of our code
+
+
+### Discussed Implementation changes:
+* 
+
+***
