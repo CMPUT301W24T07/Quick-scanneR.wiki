@@ -98,12 +98,12 @@
 
 ## March 20, 2024 Meeting
 ### Members present: 
-- [] : Ayaan
+- [ ] : Ayaan
 - [x] : Aryan
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
-- [] : Sid
+- [ ] : Sid
 
 ### What we did:
 * Discussed the complicated parts of our code
