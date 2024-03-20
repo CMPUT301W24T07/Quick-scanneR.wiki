@@ -1,7 +1,7 @@
 ## Feb 12, 2024 Meeting
 ### Members present: 
-- [x] : Ayaan
 - [x] : Aryan
+- [x] : Ayaan
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
@@ -22,8 +22,8 @@
 
 ## Feb.28th meeting:
 ### Members present: 
-- [x] : Ayaan
 - [x] : Aryan
+- [x] : Ayaan
 - [x] : Crystal  ✍️  
 - [x] : Dylan
 - [x] : Joey
@@ -46,8 +46,8 @@
 
 ## March 6, 2024 Meeting
 ### Members present: 
-- [x] : Ayaan
 - [x] : Aryan
+- [x] : Ayaan
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
@@ -70,8 +70,8 @@
 
 ## March 13, 2024 Meeting
 ### Members present: 
-- [x] : Ayaan
 - [x] : Aryan
+- [x] : Ayaan
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
@@ -98,8 +98,8 @@
 
 ## March 20, 2024 Meeting
 ### Members present: 
-- [ ] : Ayaan
 - [x] : Aryan
+- [ ] : Ayaan
 - [x] : Crystal
 - [x] : Dylan  ✍️  
 - [x] : Joey
