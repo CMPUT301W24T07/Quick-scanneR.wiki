@@ -112,3 +112,6 @@
 * Brought up and uploaded new "Issues" into Github
 
 ### Discussed Implementation changes:
+* Possibly encapsulate QR-Code into it's own class. This is for reusability of QR-Codes.
+  - containing eventID, image path, and QR-Code ID?
+  - refer to Joey or Aryan
