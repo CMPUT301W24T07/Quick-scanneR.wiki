@@ -107,9 +107,8 @@
 
 ### What we did:
 * Discussed the complicated parts of our code
-
+* Joey explained his nice UML-ish diagram for his controllers
+* Merged changes and resolved conflicts
+* Brought up and uploaded new "Issues" into Github
 
 ### Discussed Implementation changes:
-* 
-
-***
