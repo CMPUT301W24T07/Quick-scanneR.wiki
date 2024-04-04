@@ -133,6 +133,6 @@
 ### What we did:
 * Discussed what we have left to do
 * Assigned some stories
-- Event list images - Aryan 
-- Admin rights management - Sid 
-- Reassigned some stories to Joey
+  - Event list images - Aryan 
+  - Admin rights management - Sid 
+  - Reassigned some stories to Joey
