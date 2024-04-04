@@ -124,14 +124,14 @@
 - [x] : Aryan
 - [x] : Ayaan
 - [x] : Crystal
-- [x] : Dylan  ✍️  
+- [x] : Dylan    
 - [x] : Joey
-- [x] : Sid
+- [x] : Sid ✍️
 
 ### What we did:
 * Assigned remaining tasks to members
 Remaining Tasks:
-Edit Events
+Edit Events \n
 My events tab images
 Admin stuff full implementation
 Announcements
