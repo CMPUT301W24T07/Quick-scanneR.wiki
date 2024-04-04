@@ -121,7 +121,7 @@
 
 
 
-## March 20, 2024 Meeting
+## April 3, 2024 Meeting
 ### Members present: 
 - [x] : Aryan
 - [ ] : Ayaan
