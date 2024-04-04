@@ -115,3 +115,24 @@
 * Possibly encapsulate QR-Code into it's own class. This is for reusability of QR-Codes.
   - containing eventID, image path, and QR-Code ID?
   - refer to Joey or Aryan
+
+
+***
+
+
+
+## March 20, 2024 Meeting
+### Members present: 
+- [x] : Aryan
+- [ ] : Ayaan
+- [x] : Crystal
+- [x] : Dylan  ✍️  
+- [x] : Joey
+- [x] : Sid
+
+### What we did:
+* Discussed what we have left to do
+* Assigned some stories
+** Event list images - Aryan 
+** Admin rights management - Sid 
+** Reassigned some stories to Joey
