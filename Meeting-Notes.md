@@ -136,3 +136,6 @@
   - Event list images - Aryan 
   - Admin rights management - Sid 
   - Reassigned some stories to Joey
+
+
+***
