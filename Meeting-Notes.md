@@ -119,6 +119,38 @@
 
 ***
 
+## March 27, 2024 Meeting
+### Members present: 
+- [x] : Aryan
+- [x] : Ayaan
+- [x] : Crystal
+- [x] : Dylan  ✍️  
+- [x] : Joey
+- [x] : Sid
+
+### What we did:
+* Assigned remaining tasks to members
+Remaining Tasks:
+Edit Events
+My events tab images
+Admin stuff full implementation
+Announcements
+Select QR code from gallery
+App Icon
+Profile Picture Generation
+UI tweeks/optimisations
+Attendance Information
+Map and Geolocation stuff
+Add more Settings options if needed?
+Testing
+Documentation
+UI Side - Max number of attendees
+See who signed up
+Attendee check in count
+Check-in milestones
+
+***
+
 
 
 ## April 3, 2024 Meeting
@@ -139,3 +171,6 @@
 
 
 ***
+
+
+
