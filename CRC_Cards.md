@@ -3,7 +3,7 @@ Last Updated: April 7th 2024
 
 ***
 
-<h3>Administrator<h3>
+<h3>Admin<h3>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
