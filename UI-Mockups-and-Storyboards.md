@@ -4,3 +4,30 @@
 ## UI Mockups
 ![Admin View](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/67e5a44e-7e60-4206-9092-3c7e92dbdc48)
 ![image](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/588fe11a-fd86-46b5-8935-e59383e2764b)
+
+
+***
+## Attendee Signup 
+![Attendee Sign-up](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/cade3c15-1bc6-4438-9fd4-eeea68e23e17)
+
+
+***
+## Organize Events
+![Organize event stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/aa3b59b8-6cb5-4629-97e3-e231d8194479)
+
+
+*** 
+## Attendee Check-In
+![Attendee Check-in](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/0db99c73-c94f-470b-ad8d-b406b8c5a0e6)
+
+***
+## Profile Stories
+![Profile Stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/39944986-bb5d-4944-a206-b515cf17985d)
+
+***
+## Announcement Stories
+![Announcement Stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/166e95c4-51c1-4eb9-b516-c5cc57326f9d)
+
+***
+## Organizer Stories
+![Organizer Stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/0851ecbf-40f7-4f65-9dcc-264177b99fcc)
