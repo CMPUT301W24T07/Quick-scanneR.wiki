@@ -8,7 +8,7 @@
 
 ***
 ## Attendee Signup 
-![Attendee Sign-up](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/cade3c15-1bc6-4438-9fd4-eeea68e23e17)
+![Attendee Sign-up (1)](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/45951bff-0fb9-409f-86f7-2243b3c5a996)
 
 
 ***
