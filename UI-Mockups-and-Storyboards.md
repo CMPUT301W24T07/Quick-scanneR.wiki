@@ -26,7 +26,6 @@ Last Edited: Apr 8
 ![Profile Stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/39944986-bb5d-4944-a206-b515cf17985d)
 
 ***
-## Announcement Stories
 ![Announcement Stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/166e95c4-51c1-4eb9-b516-c5cc57326f9d)
 
 ***
