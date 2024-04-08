@@ -13,7 +13,7 @@
 
 ***
 ## Organize Events
-![Organize event stories](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/aa3b59b8-6cb5-4629-97e3-e231d8194479)
+![Organize event stories (1)](https://github.com/CMPUT301W24T07/Quick-scanneR/assets/90734935/8f221cd6-14ab-4159-b663-a389be1338ae)
 
 
 *** 
