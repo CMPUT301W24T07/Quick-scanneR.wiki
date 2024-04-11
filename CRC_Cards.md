@@ -78,7 +78,7 @@
 
 
 ***
-<h3><<Controller>> QRScanner<h3>
+<h3> QRScanner <h3>
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
@@ -86,7 +86,7 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Imported the google code scanner for android, 	|
+| Imported the google code scanner for android, this model acts as a controller	|
 
 ***
 
