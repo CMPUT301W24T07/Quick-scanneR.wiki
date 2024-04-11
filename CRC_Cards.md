@@ -82,11 +82,22 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Scans QR-Codes <br> Generate unique QR-Codes <br> Links Event to QR-Code   | App, MainActivity | 
+| Scans QR-Codes <br> Generate unique QR-Codes <br> Links Event to QR-Code   | FirebaseQrCodeController, MainActivity | 
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Imported the google code scanner for android, this model acts as a controller	|
+| Design Pattern: Adapter for the imported the google code scanner for android|
+
+***
+<h3> FirebaseQrCodeController <h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Handles Check-in from QR-Scanning <br> Handles deleting QR-codes <br> Handles creation/reusing of QR-codes   | QRScanner, MainActivity | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Design Pattern: Adapter for the imported the google code scanner for android|
 
 ***
 
@@ -119,19 +130,10 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Stores all of the user's App Settings <br> Stores the geolocation of the user, given the user allows geolocation <br>  | User, MainActivity | 
+| Stores all of the user's App Settings <br> Stores the geolocation of the user, given the user allows geolocation <br>  | User, Event, MainActivity | 
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
 |  Uses the Singleton Design Pattern	|
 
 ***
-<h3>Admin<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Administrator calls on the FirebaseController classes to handle the logic needed to remove items. 	|
