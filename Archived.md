@@ -56,3 +56,96 @@ How our stories are connected.
 
 ### Project Part 2: Figma UI Planning (Archived)
 ![](https://github.com/CMPUT301W24T07/Quick-scanneR/blob/main/doc/UI.png)
+
+Last Updated: April 7th 2024
+
+
+
+
+***
+
+<h3>User<h3>
+
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Can check into events.  <br> Able to Modify and upload profile information, which is listed on bottom of the CRC card. <br> Receives push notifications on the app given by event organisers. <br> View event details and announcements. <br> Should not be required to login. <br> Can create a new event. <br>  |FirebaseUserController, Event, Image, Profile, Announcement | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| 	
+
+
+***
+
+<h3> << Abstract >> Profile<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have a user's name <br> Have an email <br> Have an Image   | User | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| User has a Profile 	|
+
+
+***
+
+<h3>Events<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have a check-in and promotional QRcode <br> Have an event organiser <br> Has a list of Signup/CheckIn users <br> Has geolocation toggle <br> | App, QRScanner, FirebaseEventController | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Each Event shares similar attributes, as each Event has a QR-Code, Organiser, Location, etc. Therefore we make it a class.. 	|
+
+
+***
+<h3>FirebaseAttendanceController<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Keeps track of attendance for an Event. <br> Updates firestore when a user signs-up/checks-in to an Event <br> Pulls Attendee Lists for events   | App <br> Events <br> User | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  	|
+
+
+***
+<h3><<Controller>> QRScanner<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Scans QR-Codes <br> Generate unique QR-Codes <br> Links Event to QR-Code   | App, MainActivity | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Imported the google code scanner for android, 	|
+
+***
+
+<h3> FirebaseUserController<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Handles automatic sign in <br> Pulls current user ID <br> Adds/Deletes user in Firestore <br> Gets a list of all users  | App, All controllers, MainActivity, Firestore | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  	|
+
+***
+
+<h3>Admin<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Can browse/remove events <br> Can browse/remove images <br> Can browse/remove profiles   | App | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Administrator calls on the FirebaseController classes to handle the logic needed to remove items. 	|
+
