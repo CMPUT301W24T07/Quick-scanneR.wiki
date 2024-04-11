@@ -19,12 +19,24 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Have a user's name <br> Have an email <br> Have an Image   | User | 
+| Have a User's name <br> Have a User's email <br> Have a Profile Image <br> Autogenerate Profile photo based on User's name   | User | 
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| User has a Profile 	|
+| User has a composition relation with Profile 	|
 
+
+***
+
+<h3>Image<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have an Image Url linking it to firestorage <br> Has an image source  | Profile, Event, QRScanner, FirebaseQRController | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| In firestore, an Image is stored as a url	|
 
 ***
 
