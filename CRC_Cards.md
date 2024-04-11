@@ -6,7 +6,7 @@
 
 | Responsibilities | Collaborators |
 | ----- | ---- |
-| Can check into events.  <br> Able to Modify and upload profile information, which is listed on bottom of the CRC card. <br> Receives push notifications on the app given by event organisers. <br> View event details and announcements. <br> Should not be required to login. <br> Can create a new event. <br>  |FirebaseUserController, Event, Image, Profile, Announcement | 
+| Can check into events.  <br> Able to Modify and upload profile information, which is listed on bottom of the CRC card. <br> Receives push notifications on the app given by event organisers. <br> View event details and announcements. <br> Should not be required to login. <br> Can create a new event. <br>  Can create a new event. <br> View the list of checked-in attendees. <br> Track real-time attendance. <br> Send notifications to all attendees through the app. <br> Upload an event poster. <br> Receive alerts for important milestones. <br> Create/Share QR code image to other apps. <br>See on a map where users are checking in from.|FirebaseUserController, Event, Image, Profile, Announcement | 
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
