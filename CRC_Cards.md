@@ -97,7 +97,7 @@
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Design Pattern: Adapter for the imported the google code scanner for android|
+| |
 
 ***
 
