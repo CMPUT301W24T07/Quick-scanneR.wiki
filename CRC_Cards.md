@@ -1,8 +1,119 @@
-Last Updated: April 7th 2024
+
+***
+
+<h3>User<h3>
+
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Can check into events.  <br> Able to Modify and upload profile information, which is listed on bottom of the CRC card. <br> Receives push notifications on the app given by event organisers. <br> View event details and announcements. <br> Should not be required to login. <br> Can create a new event. <br>  |FirebaseUserController, Event, Image, Profile, Announcement | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+ 	
 
 
 ***
 
+<h3> << Abstract >> Profile<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have a user's name <br> Have an email <br> Have an Image   | User | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| User has a Profile 	|
+
+
+***
+
+<h3>Announcement<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have a EventID it's associated to <br> Have an announcement message <br> Has an Event name to display | FirebaseAnnouncementController, Event | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Each announcement belongs to exactly one event	|
+
+***
+
+<h3>Events<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Have a check-in and promotional QRcode <br> Have an event organiser <br> Has a list of Signup/CheckIn users <br> Has geolocation toggle <br> | App, QRScanner, FirebaseEventController | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Each Event shares similar attributes, as each Event has a QR-Code, Organiser, Location, etc. Therefore we make it a class.. 	|
+
+
+
+
+***
+<h3>FirebaseAttendanceController<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Keeps track of attendance for an Event. <br> Updates firestore when a user signs-up/checks-in to an Event <br> Pulls Attendee Lists for events   | App <br> Events <br> User | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  	|
+
+
+***
+<h3><<Controller>> QRScanner<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Scans QR-Codes <br> Generate unique QR-Codes <br> Links Event to QR-Code   | App, MainActivity | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+| Imported the google code scanner for android, 	|
+
+***
+
+<h3> FirebaseUserController<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Handles automatic sign in <br> Pulls current user ID <br> Adds/Deletes user in Firestore <br> Gets a list of all users  | All controllers, MainActivity, Firestore | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  	|
+
+***
+
+<h3> FirebaseAnnouncementController<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Handles adding an Announcement to firestore <br> Pulls all announcements pertaining to a user <br> Setups an announcement listener for push notifications  | User, MainActivity, Announcement | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  	|
+
+
+***
+
+<h3> SettingsDataSingleton<h3>
+
+| Responsibilities | Collaborators |
+| ----- | ---- |
+| Stores all of the user's App Settings <br> Stores the geolocation of the user, given the user allows geolocation <br>  | User, MainActivity | 
+
+| Description (Back of Card)                                                       	|
+|----------------------------------------------------------------------------------	|
+|  Uses the Singleton Design Pattern	|
+
+***
 <h3>Admin<h3>
 
 | Responsibilities | Collaborators |
@@ -11,93 +122,4 @@ Last Updated: April 7th 2024
 
 | Description (Back of Card)                                                       	|
 |----------------------------------------------------------------------------------	|
-| Administrator calls on the App Class to handle the logic needed to remove items. 	|
-
-
-***
-
-<h3>Attendee<h3>
-
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Can check into events.  <br> Able to Modify and upload profile information, which is listed on bottom of the CRC card. <br> Receives push notifications on the app given by event organisers. <br> View event details and announcements. <br> Should not be required to login.   | App | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Profile Information Includes<br>- Profile picture<br>- Name<br>- Homepage<br>- Contact Information.<br>If empty, profile picture should be automatically generated based on name.	
-
-
-***
-<h3>Organiser<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Can create a new event. <br> Generate/reuse a unique QR code. <br> Generate a unique promotion QR code. <br> View the list of checked-in attendees.  <br> Track real-time attendance. <br> Send notifications to all attendees through the app. <br> Upload an event poster. <br> Receive alerts for important milestones. <br> Share QR code image to other apps. <br> See on a map where users are <br> checking in from.   | App | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| The List of Attendees must also include information about how many times an attendee has checked into an event. 	|
-
-***
-
-<h3> << Abstract >> User<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Have a userID <br> Have a password <br> Have a name   | Organizers <br> Attendee <br> Administrator | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Organisers, Attendee, Administrator inherit from User 	|
-
-
-***
-<h3>App<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| The App class is our controller that modifies our application state. <br> Handles deletion events if an Administrator want's to delete any items.   | FireBase | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Handles the logic  for Administrator's deletion events. Interacts with the firebase backend to delete items. 	|
-
-
-***
-<h3>Events<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Have a QRcode <br> Have an event organiser <br> Have location   | App | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Each Event shares similar attributes, as each Event has a QR-Code, Organiser, Location, etc. Therefore we make it a class.. 	|
-
-
-***
-<h3>FireBase<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Keeps track of Profile Information <br> Keeps track of Event information <br> Keeps track of Images <br> Stores notification messages <br> Stores Attendee Lists for events   | App <br> Events <br> Organizer <br> Attendee <br> Administrator | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-|  	|
-
-
-***
-<h3>QR-Scanner<h3>
-
-| Responsibilities | Collaborators |
-| ----- | ---- |
-| Scans QR-Codes <br> Generate unique QR-Codes <br> Links Event to QR-Code   | App | 
-
-| Description (Back of Card)                                                       	|
-|----------------------------------------------------------------------------------	|
-| Imported Class, or we extend an imported class for specialization. 	|
-
-***
-
+| Administrator calls on the FirebaseController classes to handle the logic needed to remove items. 	|
